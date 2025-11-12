@@ -1,0 +1,64 @@
+{
+  "bfs": {
+    "pro": {
+      "id": "P1",
+      "title": "Increasing attention heads improves reasoning in some languages",
+      "abstract": "We find that increasing attention heads leads to modest improvements on multi-step reasoning for high-resource languages.",
+      "year": 2023,
+      "venue": "ACL",
+      "venue_quality": 4.5,
+      "citations": [
+        "P2"
+      ]
+    },
+    "con": {
+      "id": "P2",
+      "title": "Mixed evidence on attention head scaling",
+      "abstract": "Experiments show mixed results; some settings show no improvement when scaling heads and variance is high across languages.",
+      "year": 2022,
+      "venue": "EMNLP",
+      "venue_quality": 4.2,
+      "citations": [
+        "P3"
+      ]
+    },
+    "path_pro": [
+      "P1"
+    ],
+    "path_con": [
+      "P1",
+      "P2"
+    ]
+  },
+  "astar": {
+    "pro": {
+      "id": "P1",
+      "title": "Increasing attention heads improves reasoning in some languages",
+      "abstract": "We find that increasing attention heads leads to modest improvements on multi-step reasoning for high-resource languages.",
+      "year": 2023,
+      "venue": "ACL",
+      "venue_quality": 4.5,
+      "citations": [
+        "P2"
+      ]
+    },
+    "con": {
+      "id": "P2",
+      "title": "Mixed evidence on attention head scaling",
+      "abstract": "Experiments show mixed results; some settings show no improvement when scaling heads and variance is high across languages.",
+      "year": 2022,
+      "venue": "EMNLP",
+      "venue_quality": 4.2,
+      "citations": [
+        "P3"
+      ]
+    },
+    "path_pro": [
+      "P1"
+    ],
+    "path_con": [
+      "P1",
+      "P2"
+    ]
+  }
+}

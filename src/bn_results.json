@@ -1,0 +1,38 @@
+[
+  {
+    "id": "H1",
+    "desc": "Increasing attention heads in multilingual transformers improves multi-step reasoning",
+    "signals": {
+      "novelty": true,
+      "evidence_support": false,
+      "theory_support": true,
+      "feasibility": true,
+      "impact": true
+    },
+    "posterior": 0.8890074706510138
+  },
+  {
+    "id": "H2",
+    "desc": "Sparsifying attention (pruning heads) improves cross-lingual robustness",
+    "signals": {
+      "novelty": true,
+      "evidence_support": false,
+      "theory_support": true,
+      "feasibility": true,
+      "impact": false
+    },
+    "posterior": 0.33360032038446125
+  },
+  {
+    "id": "H3",
+    "desc": "Fine-tuning on language-specific data always outperforms multilingual fine-tuning",
+    "signals": {
+      "novelty": false,
+      "evidence_support": false,
+      "theory_support": false,
+      "feasibility": true,
+      "impact": true
+    },
+    "posterior": 0.14049586776859502
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "prior_promising": 0.2,
+  "cpts": {
+    "novelty": [0.75, 0.25],
+    "evidence_support": [0.65, 0.35],
+    "theory_support": [0.70, 0.30],
+    "feasibility": [0.85, 0.40],
+    "impact": [0.80, 0.20]
+  }
+}

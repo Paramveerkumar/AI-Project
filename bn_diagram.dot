@@ -1,0 +1,15 @@
+digraph BN {
+  rankdir=LR;
+  Promising [shape=ellipse];
+  novelty [shape=box];
+  evidence_support [shape=box];
+  theory_support [shape=box];
+  feasibility [shape=box];
+  impact [shape=box];
+
+  Promising -> novelty;
+  Promising -> evidence_support;
+  Promising -> theory_support;
+  Promising -> feasibility;
+  Promising -> impact;
+}

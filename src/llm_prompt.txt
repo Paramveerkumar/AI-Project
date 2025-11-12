@@ -1,0 +1,24 @@
+You are an expert research assistant. Generate a concise, testable hypothesis write-up and reviewer questions.
+
+Context (machine-readable):
+- BN_top_id: H1
+- BN_top_desc: Increasing attention heads in multilingual transformers improves multi-step reasoning
+- BN_posterior: 0.889
+- BN_signals: {'novelty': True, 'evidence_support': False, 'theory_support': True, 'feasibility': True, 'impact': True}
+
+Retrieved evidence (placeholders):
+- BFS PRO: [CITATION: P1] Increasing attention heads improves reasoning in some languages (ACL,2023)
+- BFS CON: [CITATION: P2] Mixed evidence on attention head scaling (EMNLP,2022)
+- ASTAR PRO: [CITATION: P1] Increasing attention heads improves reasoning in some languages (ACL,2023)
+- ASTAR CON: [CITATION: P2] Mixed evidence on attention head scaling (EMNLP,2022)
+
+Planned actions:
+DefineVariables -> ChooseDatasets -> RunPilot -> AnalyzeResults
+
+Requirements for the write-up:
+1) A single, testable hypothesis statement. Use no unsupported claims; every factual claim must include a citation placeholder like [CITATION: <ID>] or explicitly say 'no supporting evidence in corpus'.
+2) 3 measurable predictions (with metrics where possible).
+3) A concise experimental checklist (5 items) with clear pass/fail criteria.
+4) 5 likely reviewer questions (threats to validity, necessary ablations, ethics/data risks).
+
+Produce the write-up as markdown with citation placeholders. Avoid speculative or unverified claims.

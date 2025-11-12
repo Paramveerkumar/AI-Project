@@ -1,0 +1,38 @@
+[
+  {
+    "id": "P1",
+    "title": "Increasing attention heads improves reasoning in some languages",
+    "abstract": "We find that increasing attention heads leads to modest improvements on multi-step reasoning for high-resource languages.",
+    "year": 2023,
+    "venue": "ACL",
+    "venue_quality": 4.5,
+    "citations": ["P2"]
+  },
+  {
+    "id": "P2",
+    "title": "Mixed evidence on attention head scaling",
+    "abstract": "Experiments show mixed results; some settings show no improvement when scaling heads and variance is high across languages.",
+    "year": 2022,
+    "venue": "EMNLP",
+    "venue_quality": 4.2,
+    "citations": ["P3"]
+  },
+  {
+    "id": "P3",
+    "title": "Theoretical bounds on attention sparsity",
+    "abstract": "A theoretical analysis suggests that sparsifying attention or limiting head interactions can help generalization under certain priors.",
+    "year": 2021,
+    "venue": "ICML",
+    "venue_quality": 4.8,
+    "citations": []
+  },
+  {
+    "id": "P4",
+    "title": "Practical issues when fine-tuning multilingual models",
+    "abstract": "Fine-tuning on language-specific data sometimes outperforms multilingual fine-tuning but requires careful dataset curation.",
+    "year": 2020,
+    "venue": "NAACL",
+    "venue_quality": 3.9,
+    "citations": []
+  }
+]

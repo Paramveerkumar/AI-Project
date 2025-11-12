@@ -1,0 +1,8 @@
+{
+  "title": "Reasoning performance in multilingual transformers",
+  "summary": "Prior experiments show that multilingual transformers with standard attention and 12 heads perform well on translation but show inconsistent gains on multi-step reasoning tasks. Evidence has high variance across languages. Limited compute prevented large-scale ablation of attention heads. Theoretical work suggests attention sparsity and head count may affect cross-lingual generalization.",
+  "datasets": ["XWinograd", "MultiNLI-mt"],
+  "methods": ["mBERT", "XLM-R"],
+  "prior_results": "mixed",
+  "budget": "moderate"
+}

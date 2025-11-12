@@ -1,0 +1,38 @@
+{
+  "base_plan": [
+    "DefineVariables",
+    "ChooseDatasets",
+    "SelectBaselines",
+    "DesignAblations",
+    "RunPilot",
+    "AnalyzeResults"
+  ],
+  "pop": {
+    "base": [
+      "DefineVariables",
+      "ChooseDatasets",
+      "SelectBaselines",
+      "DesignAblations",
+      "RunPilot",
+      "AnalyzeResults",
+      "RiskCheck"
+    ],
+    "branches": {
+      "if_small_effect": [
+        "ExpandData",
+        "ReRunPilot",
+        "AnalyzeResults"
+      ],
+      "else_proceed": [
+        "DefineVariables",
+        "ChooseDatasets",
+        "SelectBaselines",
+        "DesignAblations",
+        "RunPilot",
+        "AnalyzeResults",
+        "RiskCheck",
+        "FullRun"
+      ]
+    }
+  }
+}
